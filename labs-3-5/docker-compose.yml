@@ -1,0 +1,20 @@
+services:
+  mongo:
+    image: mongo:7.0
+    ports:
+      - "27019:27017"
+    volumes:
+      - mongo_data:/data/db
+
+  web:
+    build: .
+    environment:
+      ECOPULSE_MONGO_URI: mongodb://mongo:27017
+      ECOPULSE_MONGO_DB: ecopulse
+    depends_on:
+      - mongo
+    ports:
+      - "8010:8000"
+
+volumes:
+  mongo_data:

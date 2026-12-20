@@ -1,0 +1,520 @@
+Завантажено: {'buildings': 3, 'devices': 5, 'measurements': 360}
+{
+  "buildings": [
+    {
+      "code": "BLD-A",
+      "name": "Корпус А",
+      "address": "вул. Науки, 14",
+      "city": "Харків",
+      "area_m2": 1200.5,
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          36.2323,
+          50.0087
+        ]
+      },
+      "created_at": "2026-01-10 00:00:00"
+    },
+    {
+      "code": "BLD-B",
+      "name": "Корпус Б",
+      "address": "вул. Науки, 16",
+      "city": "Харків",
+      "area_m2": 980.0,
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          36.234,
+          50.0095
+        ]
+      },
+      "created_at": "2026-01-12 00:00:00"
+    },
+    {
+      "code": "BLD-C",
+      "name": "Лабораторний корпус",
+      "address": "пр. Незалежності, 7",
+      "city": "Харків",
+      "area_m2": 1500.0,
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          36.228,
+          50.006
+        ]
+      },
+      "created_at": "2026-02-01 00:00:00"
+    }
+  ],
+  "building_a_devices": [
+    {
+      "serial_number": "MTR-A-01",
+      "building_code": "BLD-A",
+      "device_type": "meter",
+      "unit": "kWh",
+      "status": "active",
+      "installed_at": "2026-01-15 00:00:00"
+    },
+    {
+      "serial_number": "MTR-A-02",
+      "building_code": "BLD-A",
+      "device_type": "meter",
+      "unit": "kWh",
+      "status": "active",
+      "installed_at": "2026-01-15 00:00:00"
+    }
+  ],
+  "recent_measurements": [
+    {
+      "device_serial": "MTR-A-01",
+      "building_code": "BLD-A",
+      "measured_at": "2026-09-30 18:00:00",
+      "value": 37.26,
+      "quality_flag": "ok"
+    },
+    {
+      "device_serial": "MTR-A-01",
+      "building_code": "BLD-A",
+      "measured_at": "2026-09-30 12:00:00",
+      "value": 35.71,
+      "quality_flag": "ok"
+    },
+    {
+      "device_serial": "MTR-A-01",
+      "building_code": "BLD-A",
+      "measured_at": "2026-09-30 08:00:00",
+      "value": 29.46,
+      "quality_flag": "ok"
+    }
+  ],
+  "filtered": [
+    {
+      "device_serial": "MTR-A-02",
+      "building_code": "BLD-A",
+      "measured_at": "2026-09-30 18:00:00",
+      "value": 42.3
+    },
+    {
+      "device_serial": "MTR-A-01",
+      "building_code": "BLD-A",
+      "measured_at": "2026-09-07 18:00:00",
+      "value": 42.27
+    },
+    {
+      "device_serial": "MTR-A-01",
+      "building_code": "BLD-A",
+      "measured_at": "2026-09-14 18:00:00",
+      "value": 42.14
+    },
+    {
+      "device_serial": "MTR-A-02",
+      "building_code": "BLD-A",
+      "measured_at": "2026-09-23 18:00:00",
+      "value": 41.76
+    },
+    {
+      "device_serial": "MTR-A-02",
+      "building_code": "BLD-A",
+      "measured_at": "2026-09-27 18:00:00",
+      "value": 41.72
+    },
+    {
+      "device_serial": "MTR-A-01",
+      "building_code": "BLD-A",
+      "measured_at": "2026-09-02 18:00:00",
+      "value": 41.72
+    },
+    {
+      "device_serial": "MTR-A-01",
+      "building_code": "BLD-A",
+      "measured_at": "2026-09-28 18:00:00",
+      "value": 41.68
+    },
+    {
+      "device_serial": "MTR-A-01",
+      "building_code": "BLD-A",
+      "measured_at": "2026-09-09 18:00:00",
+      "value": 41.35
+    },
+    {
+      "device_serial": "MTR-A-02",
+      "building_code": "BLD-A",
+      "measured_at": "2026-09-14 18:00:00",
+      "value": 41.27
+    },
+    {
+      "device_serial": "MTR-A-02",
+      "building_code": "BLD-A",
+      "measured_at": "2026-09-17 18:00:00",
+      "value": 40.48
+    },
+    {
+      "device_serial": "MTR-A-02",
+      "building_code": "BLD-A",
+      "measured_at": "2026-09-02 18:00:00",
+      "value": 40.46
+    },
+    {
+      "device_serial": "MTR-A-02",
+      "building_code": "BLD-A",
+      "measured_at": "2026-09-29 18:00:00",
+      "value": 40.17
+    },
+    {
+      "device_serial": "MTR-A-02",
+      "building_code": "BLD-A",
+      "measured_at": "2026-09-26 18:00:00",
+      "value": 39.77
+    },
+    {
+      "device_serial": "MTR-A-02",
+      "building_code": "BLD-A",
+      "measured_at": "2026-09-22 18:00:00",
+      "value": 38.87
+    },
+    {
+      "device_serial": "MTR-A-02",
+      "building_code": "BLD-A",
+      "measured_at": "2026-09-18 18:00:00",
+      "value": 38.85
+    },
+    {
+      "device_serial": "MTR-A-01",
+      "building_code": "BLD-A",
+      "measured_at": "2026-09-01 18:00:00",
+      "value": 38.48
+    },
+    {
+      "device_serial": "MTR-A-01",
+      "building_code": "BLD-A",
+      "measured_at": "2026-09-20 18:00:00",
+      "value": 38.44
+    },
+    {
+      "device_serial": "MTR-A-01",
+      "building_code": "BLD-A",
+      "measured_at": "2026-09-16 18:00:00",
+      "value": 38.4
+    },
+    {
+      "device_serial": "MTR-A-02",
+      "building_code": "BLD-A",
+      "measured_at": "2026-09-24 12:00:00",
+      "value": 37.99
+    },
+    {
+      "device_serial": "MTR-A-02",
+      "building_code": "BLD-A",
+      "measured_at": "2026-09-16 12:00:00",
+      "value": 37.95
+    },
+    {
+      "device_serial": "MTR-A-02",
+      "building_code": "BLD-A",
+      "measured_at": "2026-09-09 18:00:00",
+      "value": 37.85
+    },
+    {
+      "device_serial": "MTR-A-02",
+      "building_code": "BLD-A",
+      "measured_at": "2026-09-08 12:00:00",
+      "value": 37.78
+    },
+    {
+      "device_serial": "MTR-A-01",
+      "building_code": "BLD-A",
+      "measured_at": "2026-09-06 18:00:00",
+      "value": 37.74
+    },
+    {
+      "device_serial": "MTR-A-02",
+      "building_code": "BLD-A",
+      "measured_at": "2026-09-03 12:00:00",
+      "value": 37.71
+    },
+    {
+      "device_serial": "MTR-A-01",
+      "building_code": "BLD-A",
+      "measured_at": "2026-09-26 18:00:00",
+      "value": 37.69
+    },
+    {
+      "device_serial": "MTR-A-01",
+      "building_code": "BLD-A",
+      "measured_at": "2026-09-28 08:00:00",
+      "value": 37.64
+    },
+    {
+      "device_serial": "MTR-A-02",
+      "building_code": "BLD-A",
+      "measured_at": "2026-09-08 18:00:00",
+      "value": 37.62
+    },
+    {
+      "device_serial": "MTR-A-01",
+      "building_code": "BLD-A",
+      "measured_at": "2026-09-18 18:00:00",
+      "value": 37.5
+    },
+    {
+      "device_serial": "MTR-A-02",
+      "building_code": "BLD-A",
+      "measured_at": "2026-09-17 12:00:00",
+      "value": 37.43
+    },
+    {
+      "device_serial": "MTR-A-02",
+      "building_code": "BLD-A",
+      "measured_at": "2026-09-07 18:00:00",
+      "value": 37.4
+    },
+    {
+      "device_serial": "MTR-A-02",
+      "building_code": "BLD-A",
+      "measured_at": "2026-09-30 08:00:00",
+      "value": 37.38
+    },
+    {
+      "device_serial": "MTR-A-01",
+      "building_code": "BLD-A",
+      "measured_at": "2026-09-30 18:00:00",
+      "value": 37.26
+    },
+    {
+      "device_serial": "MTR-A-01",
+      "building_code": "BLD-A",
+      "measured_at": "2026-09-10 08:00:00",
+      "value": 37.25
+    },
+    {
+      "device_serial": "MTR-A-02",
+      "building_code": "BLD-A",
+      "measured_at": "2026-09-13 18:00:00",
+      "value": 37.24
+    },
+    {
+      "device_serial": "MTR-A-02",
+      "building_code": "BLD-A",
+      "measured_at": "2026-09-01 08:00:00",
+      "value": 37.22
+    },
+    {
+      "device_serial": "MTR-A-01",
+      "building_code": "BLD-A",
+      "measured_at": "2026-09-17 12:00:00",
+      "value": 37.17
+    },
+    {
+      "device_serial": "MTR-A-01",
+      "building_code": "BLD-A",
+      "measured_at": "2026-09-11 12:00:00",
+      "value": 37.14
+    },
+    {
+      "device_serial": "MTR-A-02",
+      "building_code": "BLD-A",
+      "measured_at": "2026-09-13 08:00:00",
+      "value": 37.13
+    },
+    {
+      "device_serial": "MTR-A-01",
+      "building_code": "BLD-A",
+      "measured_at": "2026-09-22 18:00:00",
+      "value": 36.94
+    },
+    {
+      "device_serial": "MTR-A-01",
+      "building_code": "BLD-A",
+      "measured_at": "2026-09-22 12:00:00",
+      "value": 36.75
+    },
+    {
+      "device_serial": "MTR-A-02",
+      "building_code": "BLD-A",
+      "measured_at": "2026-09-04 18:00:00",
+      "value": 36.68
+    },
+    {
+      "device_serial": "MTR-A-01",
+      "building_code": "BLD-A",
+      "measured_at": "2026-09-10 18:00:00",
+      "value": 36.61
+    },
+    {
+      "device_serial": "MTR-A-02",
+      "building_code": "BLD-A",
+      "measured_at": "2026-09-21 18:00:00",
+      "value": 36.47
+    },
+    {
+      "device_serial": "MTR-A-02",
+      "building_code": "BLD-A",
+      "measured_at": "2026-09-04 12:00:00",
+      "value": 36.37
+    },
+    {
+      "device_serial": "MTR-A-01",
+      "building_code": "BLD-A",
+      "measured_at": "2026-09-21 18:00:00",
+      "value": 36.15
+    },
+    {
+      "device_serial": "MTR-A-01",
+      "building_code": "BLD-A",
+      "measured_at": "2026-09-24 08:00:00",
+      "value": 36.1
+    },
+    {
+      "device_serial": "MTR-A-01",
+      "building_code": "BLD-A",
+      "measured_at": "2026-09-11 18:00:00",
+      "value": 36.1
+    },
+    {
+      "device_serial": "MTR-A-01",
+      "building_code": "BLD-A",
+      "measured_at": "2026-09-25 12:00:00",
+      "value": 36.04
+    },
+    {
+      "device_serial": "MTR-A-02",
+      "building_code": "BLD-A",
+      "measured_at": "2026-09-10 08:00:00",
+      "value": 35.94
+    },
+    {
+      "device_serial": "MTR-A-02",
+      "building_code": "BLD-A",
+      "measured_at": "2026-09-28 18:00:00",
+      "value": 35.91
+    },
+    {
+      "device_serial": "MTR-A-01",
+      "building_code": "BLD-A",
+      "measured_at": "2026-09-30 12:00:00",
+      "value": 35.71
+    },
+    {
+      "device_serial": "MTR-A-01",
+      "building_code": "BLD-A",
+      "measured_at": "2026-09-26 08:00:00",
+      "value": 35.67
+    },
+    {
+      "device_serial": "MTR-A-02",
+      "building_code": "BLD-A",
+      "measured_at": "2026-09-24 08:00:00",
+      "value": 35.64
+    },
+    {
+      "device_serial": "MTR-A-01",
+      "building_code": "BLD-A",
+      "measured_at": "2026-09-05 08:00:00",
+      "value": 35.64
+    },
+    {
+      "device_serial": "MTR-A-02",
+      "building_code": "BLD-A",
+      "measured_at": "2026-09-24 18:00:00",
+      "value": 35.62
+    },
+    {
+      "device_serial": "MTR-A-02",
+      "building_code": "BLD-A",
+      "measured_at": "2026-09-18 08:00:00",
+      "value": 35.33
+    },
+    {
+      "device_serial": "MTR-A-01",
+      "building_code": "BLD-A",
+      "measured_at": "2026-09-15 08:00:00",
+      "value": 35.32
+    },
+    {
+      "device_serial": "MTR-A-02",
+      "building_code": "BLD-A",
+      "measured_at": "2026-09-03 18:00:00",
+      "value": 35.25
+    },
+    {
+      "device_serial": "MTR-A-01",
+      "building_code": "BLD-A",
+      "measured_at": "2026-09-12 12:00:00",
+      "value": 35.21
+    },
+    {
+      "device_serial": "MTR-A-02",
+      "building_code": "BLD-A",
+      "measured_at": "2026-09-20 08:00:00",
+      "value": 35.07
+    }
+  ],
+  "consumption": [
+    {
+      "samples": 180,
+      "building_code": "BLD-A",
+      "building_name": "Корпус А",
+      "total_kwh": 5904.58,
+      "avg_kwh": 32.8
+    },
+    {
+      "samples": 90,
+      "building_code": "BLD-B",
+      "building_name": "Корпус Б",
+      "total_kwh": 2131.0,
+      "avg_kwh": 23.68
+    },
+    {
+      "samples": 90,
+      "building_code": "BLD-C",
+      "building_name": "Лабораторний корпус",
+      "total_kwh": 2087.08,
+      "avg_kwh": 23.19
+    }
+  ],
+  "top_devices": [
+    {
+      "device_serial": "MTR-A-02",
+      "total_kwh": 2961.23
+    },
+    {
+      "device_serial": "MTR-A-01",
+      "total_kwh": 2943.35
+    },
+    {
+      "device_serial": "MTR-B-01",
+      "total_kwh": 2131.0
+    }
+  ],
+  "trend": [
+    {
+      "date": "2026-09-01",
+      "total_kwh": 198.07
+    },
+    {
+      "date": "2026-09-02",
+      "total_kwh": 194.66
+    },
+    {
+      "date": "2026-09-03",
+      "total_kwh": 187.68
+    },
+    {
+      "date": "2026-09-04",
+      "total_kwh": 197.54
+    },
+    {
+      "date": "2026-09-05",
+      "total_kwh": 186.91
+    },
+    {
+      "date": "2026-09-06",
+      "total_kwh": 190.19
+    },
+    {
+      "date": "2026-09-07",
+      "total_kwh": 199.1
+    }
+  ]
+}
